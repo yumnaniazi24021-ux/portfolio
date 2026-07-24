@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MORIÉ — Velvet Matcha: An experimental luxury portfolio concept showcasing a layered matcha beverage crafted for quiet energy, color, and texture.">
+  <title>MORIÉ | Velvet Matcha — Matcha, in motion.</title>
+  
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Fine Film Grain Overlay for Luxury Texture -->
+  <div class="film-grain-overlay" aria-hidden="true"></div>
+
+  <!-- Global Pinned Cup Wrapper (Moves across sections) -->
+  <div class="global-cup-container" id="cup-container">
+    <img src="public/assets/images/matcha_cup.png" alt="MORIÉ Velvet Matcha Cup" class="global-cup-image" id="cup-image">
+  </div>
+
+  <!-- Fixed Minimal Navigation -->
+  <header class="navbar" id="navbar">
+    <a href="#" class="nav-brand" id="nav-logo">MORIÉ</a>
+    <nav class="nav-links" id="nav-menu">
+      <a href="#essence" class="nav-link">The Essence</a>
+      <a href="#layers" class="nav-link">The Layers</a>
+      <a href="#closeup" class="nav-link">The Texture</a>
+      <a href="#ritual" class="nav-link">The Ritual</a>
+      <a href="#taste" class="nav-link">The Taste</a>
+      <a href="#signature" class="nav-link">The Moment</a>
+    </nav>
+    <a href="#cta" class="nav-cta-btn" id="nav-cta">Explore the ritual</a>
+    
+    <!-- Mobile Menu Toggle Button -->
+    <button class="mobile-toggle" aria-label="Toggle navigation menu" id="mobile-toggle-btn">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <nav class="drawer-links">
+      <a href="#essence" class="drawer-link">The Essence</a>
+      <a href="#layers" class="drawer-link">The Layers</a>
+      <a href="#closeup" class="drawer-link">The Texture</a>
+      <a href="#ritual" class="drawer-link">The Ritual</a>
+      <a href="#taste" class="drawer-link">The Taste</a>
+      <a href="#signature" class="drawer-link">The Moment</a>
+      <a href="#cta" class="drawer-cta-btn">Experience MORIÉ</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Cinematic Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-container">
+        <!-- HTML5 Canvas for the 120-frame animation sequence -->
+        <canvas id="hero-canvas" class="hero-canvas"></canvas>
+        <div class="hero-fallback-bg" style="background-image: url('public/assets/images/matcha_hero.png');"></div>
+      </div>
+      
+      <div class="hero-content">
+        <h1 class="hero-title" id="hero-headline">
+          <span class="title-word">MATCHA,</span>
+          <span class="title-word">IN MOTION.</span>
+        </h1>
+        
+        <div class="hero-bottom-grid">
+          <div class="hero-meta">
+            <span class="meta-label">MORIÉ — VOL. I</span>
+          </div>
+          <div></div>
+          <div class="hero-scroll-indicator">
+            <span class="scroll-arrow" aria-hidden="true">↓</span>
+            <span class="scroll-text">Scroll to explore</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: The Essence -->
+    <section class="section-essence" id="essence">
+      <div class="section-container split-layout">
+        <div class="split-col-left content-block">
+          <span class="section-number">01 / ESSENCE</span>
+          <h2 class="section-title reveal-text">Calm energy,<br>built in layers.</h2>
+          <p class="section-body text-balance">
+            Velvet Matcha is designed to slow down the rush. By stacking clean organic ingredients in precise geometric layers, we invite a moment of deliberate focus. Each sip is a transition from crisp refreshment to deep, earthy grounding.
+          </p>
+        </div>
+        <div class="split-col-right visual-target-right" id="essence-visual-anchor">
+          <img src="public/assets/images/matcha_cup.png" alt="MORIÉ Velvet Matcha Cup" class="mobile-local-cup multiply-blend">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Built in Layers -->
+    <section class="section-layers" id="layers">
+      <div class="section-container split-layout reversed">
+        <div class="split-col-left visual-target-left" id="layers-visual-anchor">
+          <img src="public/assets/images/matcha_cup.png" alt="MORIÉ Velvet Matcha Cup" class="mobile-local-cup multiply-blend">
+        </div>
+        <div class="split-col-right content-block">
+          <span class="section-number">02 / COMPOSITION</span>
+          <h2 class="section-title reveal-text">Every layer<br>has a purpose.</h2>
+          
+          <div class="editorial-rows">
+            <div class="editorial-row">
+              <div class="row-header">
+                <span class="row-title">MATCHA</span>
+                <span class="row-subtitle">TOP LAYER</span>
+              </div>
+              <p class="row-desc">Earthy, vivid and balanced. Whisked slowly to form a rich, aerated crown of organic green energy.</p>
+            </div>
+            
+            <div class="editorial-row">
+              <div class="row-header">
+                <span class="row-title">MILK</span>
+                <span class="row-subtitle">MIDDLE LAYER</span>
+              </div>
+              <p class="row-desc">Cold, smooth and softly textured. The creamy body that gently buffers the herbal depth of the tea.</p>
+            </div>
+            
+            <div class="editorial-row">
+              <div class="row-header">
+                <span class="row-title">ICE</span>
+                <span class="row-subtitle">BASE ELEMENT</span>
+              </div>
+              <p class="row-desc">Clean structure and instant refreshment. Double-filtered ice blocks that sustain temperature and suspension.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Texture Close-Up -->
+    <section class="section-closeup" id="closeup">
+      <div class="section-container">
+        <div class="closeup-layout">
+          <div class="closeup-visual-wrapper" id="closeup-mask-wrapper">
+            <img src="public/assets/images/matcha_closeup.jpg" alt="Swirls and texture of iced matcha" class="closeup-image" id="closeup-img">
+            <div class="closeup-annotation">
+              <span>Cold-whisked / layered / served over ice</span>
+            </div>
+          </div>
+          
+          <div class="closeup-content">
+            <span class="section-number">03 / DETAILS</span>
+            <h2 class="closeup-title">Texture you<br>can almost feel.</h2>
+            <p class="closeup-desc">
+              Look closely. The microscopic suspensions of shade-grown green tea leaves suspended in cold, micro-foamed milk create a fluid canvas that shifts continuously. A kinetic art piece in a glass.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: The Ritual -->
+    <section class="section-ritual" id="ritual">
+      <div class="section-container split-layout">
+        <div class="split-col-left content-block" id="ritual-left">
+          <span class="section-number">04 / EXPERIENCE</span>
+          <h2 class="section-title reveal-text">Made slowly.<br>Experienced instantly.</h2>
+          <p class="section-body">
+            The transition from raw powder to Velvet Matcha is a meditative progression. It requires patience to brew, but rewards the senses immediately upon contact.
+          </p>
+          
+          <div class="ritual-steps-container">
+            <div class="ritual-step" id="step-01">
+              <div class="step-num">01</div>
+              <div class="step-details">
+                <h3 class="step-title">Whisk</h3>
+                <p class="step-text">Double-sifted Uji matcha powder whisked at 80°C using a traditional bamboo chasen to create an micro-aerated foam layer.</p>
+              </div>
+            </div>
+            
+            <div class="ritual-step" id="step-02">
+              <div class="step-num">02</div>
+              <div class="step-details">
+                <h3 class="step-title">Layer</h3>
+                <p class="step-text">Chilled, organic textured milk is poured over structured ice blocks, creating a dense white cushion of suspension.</p>
+              </div>
+            </div>
+            
+            <div class="ritual-step" id="step-03">
+              <div class="step-num">03</div>
+              <div class="step-details">
+                <h3 class="step-title">Pour</h3>
+                <p class="step-text">The warm, frothy green matcha is slowly drizzled over the top, suspended perfectly as it begins its elegant cascade.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="split-col-right visual-target-right" id="ritual-visual-anchor">
+          <img src="public/assets/images/matcha_cup.png" alt="MORIÉ Velvet Matcha Cup" class="mobile-local-cup multiply-blend">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Taste Profile -->
+    <section class="section-taste" id="taste">
+      <div class="section-container">
+        <span class="section-number">05 / PROFILE</span>
+        <h2 class="taste-section-title">Earthy. Creamy. Quietly bold.</h2>
+        
+        <div class="taste-grid">
+          <!-- Gauge 1 -->
+          <div class="taste-item">
+            <div class="taste-header">
+              <span class="taste-label">Earthiness</span>
+              <span class="taste-value">82%</span>
+            </div>
+            <div class="taste-gauge">
+              <div class="taste-gauge-fill" style="--fill-width: 82%;"></div>
+            </div>
+            <p class="taste-desc">Rich, shade-grown chlorophyllic depth with a mineral base.</p>
+          </div>
+
+          <!-- Gauge 2 -->
+          <div class="taste-item">
+            <div class="taste-header">
+              <span class="taste-label">Creaminess</span>
+              <span class="taste-value">76%</span>
+            </div>
+            <div class="taste-gauge">
+              <div class="taste-gauge-fill" style="--fill-width: 76%;"></div>
+            </div>
+            <p class="taste-desc">Soft, velvety suspension that coats the palate cleanly.</p>
+          </div>
+
+          <!-- Gauge 3 -->
+          <div class="taste-item">
+            <div class="taste-header">
+              <span class="taste-label">Sweetness</span>
+              <span class="taste-value">38%</span>
+            </div>
+            <div class="taste-gauge">
+              <div class="taste-gauge-fill" style="--fill-width: 38%;"></div>
+            </div>
+            <p class="taste-desc">Subtle, natural L-theanine sweetness, void of added sugars.</p>
+          </div>
+
+          <!-- Gauge 4 -->
+          <div class="taste-item">
+            <div class="taste-header">
+              <span class="taste-label">Freshness</span>
+              <span class="taste-value">91%</span>
+            </div>
+            <div class="taste-gauge">
+              <div class="taste-gauge-fill" style="--fill-width: 91%;"></div>
+            </div>
+            <p class="taste-desc">Clean, grassy notes that linger with crisp clarity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Signature Moment -->
+    <section class="section-signature" id="signature">
+      <div class="signature-bg-overlay" style="background-image: url('public/assets/images/matcha_splash.png');"></div>
+      <div class="signature-grain-overlay"></div>
+      
+      <div class="section-container signature-layout">
+        <h2 class="signature-title">One drink.<br>Infinite detail.</h2>
+        
+        <div class="signature-visual-anchor" id="signature-visual-anchor">
+          <img src="public/assets/images/matcha_cup.png" alt="MORIÉ Velvet Matcha Cup" class="mobile-local-cup normal-blend">
+        </div>
+        
+        <div class="signature-details">
+          <p class="signature-text">
+            When ice, milk, and matcha converge under deliberate motion, they form a suspended landscape. A quiet, kinetic energy that is beautiful from every angle.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Final CTA -->
+    <section class="section-cta" id="cta">
+      <div class="section-container cta-layout">
+        <span class="cta-subtitle">MORIÉ RITUAL</span>
+        <h2 class="cta-title">Drink the calm.<br>Keep the edge.</h2>
+        <p class="cta-desc">
+          Velvet Matcha is an exploration of color, texture, and quiet energy. Experience the modern ritual of tea, designed for clarity.
+        </p>
+        <div class="cta-actions">
+          <a href="#" class="btn-primary large">Experience MORIÉ</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <a href="#" class="footer-logo">MORIÉ</a>
+        <span class="footer-tagline">Matcha, in motion.</span>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 MORIÉ. All rights reserved.</p>
+        <p class="footer-credit">Experimental concept project</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- GSAP & ScrollTrigger from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Application JS -->
+  <script src="app.js"></script>
+</body>
+</html>
